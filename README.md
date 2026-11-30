@@ -6,7 +6,11 @@ Hi, I'm **Rathlavath Chatrapathi**, a B.Sc. Computer Science student at BITS Pil
 
 - **TryHackMe**: Jr Penetration Tester learning path, 95+ hours of guided labs
 - **Training**: Mindenious cybersecurity training (Apr to May 2026)
-- **Local learning prototype (in progress)**: an n8n workflow that automates reconnaissance and reporting, built on my own machine for learning
+
+## Certificates
+
+- Jr Penetration Tester Learning Path Certificate - TryHackMe (completed September 2026, credential THM-RRSZ7IPKIC)
+- Certificate of Training in Cyber Security - Mindenious (issued May 2026, ID MIND-TRN-603)
 
 ## Tools and skills
 
